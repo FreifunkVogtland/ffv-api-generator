@@ -102,6 +102,12 @@ generic_api = {
             'description': 'First Freifunk Vogtland VPN server vpn01',
             'url': 'https://github.com/FreifunkVogtland/site-ffv/commit/167dc5588025cdfc881cac46edbeddc1dddcb278',
         },
+        {
+            'timestamp': '2016-10-04',
+            'category': 'technical',
+            'description': 'FFRL based uplink, split from the Freifunk Chemnitz VPN server infrastructure',
+            'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/H6S6E6PRMKY6JTL35PZ6XFS6X4NXQQZ6/',
+        },
     ],
     'url': 'https://vogtland.freifunk.net/',
 }
@@ -471,6 +477,12 @@ cities = {
                 'category': 'technical',
                 'description': 'First Freifunk Vogtland VPN server vpn01',
                 'url': 'https://github.com/FreifunkVogtland/site-ffv/commit/167dc5588025cdfc881cac46edbeddc1dddcb278',
+            },
+            {
+                'timestamp': '2016-10-04',
+                'category': 'technical',
+                'description': 'FFRL based uplink, split from the Freifunk Chemnitz VPN server infrastructure',
+                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/H6S6E6PRMKY6JTL35PZ6XFS6X4NXQQZ6/',
             },
         ],
     },
