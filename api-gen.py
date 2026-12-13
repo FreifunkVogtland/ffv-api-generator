@@ -84,6 +84,12 @@ generic_api = {
             'description': 'Refounding of Freifunk Vogtland',
             'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/QANI7KKWLHA7NESKCGDW5MAODU7W7HOS/',
         },
+        {
+            'timestamp': '2016-05-10',
+            'category': 'technical',
+            'description': 'Meeting with Freifunk Chemnitz, start to use their VPN server infrastructure',
+            'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/LEXIDQ66ZOXN2TSVQ3CKXYNZZA7ZLF5K/',
+        },
     ],
     'url': 'https://vogtland.freifunk.net/',
 }
@@ -435,6 +441,12 @@ cities = {
                 'category': 'lifecycle',
                 'description': 'Refounding of Freifunk Vogtland',
                 'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/QANI7KKWLHA7NESKCGDW5MAODU7W7HOS/',
+            },
+            {
+                'timestamp': '2016-05-10',
+                'category': 'technical',
+                'description': 'Meeting with Freifunk Chemnitz, start to use their VPN server infrastructure',
+                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/LEXIDQ66ZOXN2TSVQ3CKXYNZZA7ZLF5K/',
             },
         ],
     },
