@@ -405,6 +405,14 @@ cities = {
                 'lon': 12.116667,
             },
         },
+        'timeline': [
+            {
+                'timestamp': '2017-02-28',
+                'category': 'outreach',
+                'description': 'Membership in Dachverband Stadtmarketing Plauen e.V.',
+                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/message/QFAIBXSV7FCKIYKPPUU3VN6YOSZ4KWPO/',
+            },
+        ],
     },
     "POE": {
         'location': {
