@@ -77,6 +77,14 @@ generic_api = {
             'autoupdate',
         ],
     },
+    'timeline': [
+        {
+            'timestamp': '2016-04-12',
+            'category': 'lifecycle',
+            'description': 'Refounding of Freifunk Vogtland',
+            'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/QANI7KKWLHA7NESKCGDW5MAODU7W7HOS/',
+        },
+    ],
     'url': 'https://vogtland.freifunk.net/',
 }
 
@@ -421,6 +429,12 @@ cities = {
                 'category': 'lifecycle',
                 'description': 'Founding of Freifunk Vogtland',
                 'url': 'https://vogtland.freifunk.net/wer-ist-freifunk-vogtland/',
+            },
+            {
+                'timestamp': '2016-04-12',
+                'category': 'lifecycle',
+                'description': 'Refounding of Freifunk Vogtland',
+                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/QANI7KKWLHA7NESKCGDW5MAODU7W7HOS/',
             },
         ],
     },
