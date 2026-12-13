@@ -472,54 +472,6 @@ cities = {
                 'description': 'Founding of Freifunk Vogtland',
                 'url': 'https://vogtland.freifunk.net/wer-ist-freifunk-vogtland/',
             },
-            {
-                'timestamp': '2016-04-12',
-                'category': 'lifecycle',
-                'description': 'Refounding of Freifunk Vogtland',
-                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/QANI7KKWLHA7NESKCGDW5MAODU7W7HOS/',
-            },
-            {
-                'timestamp': '2016-05-10',
-                'category': 'technical',
-                'description': 'Meeting with Freifunk Chemnitz, start to use their VPN server infrastructure',
-                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/LEXIDQ66ZOXN2TSVQ3CKXYNZZA7ZLF5K/',
-            },
-            {
-                'timestamp': '2016-05-15',
-                'category': 'technical',
-                'description': 'First Gluon based firmware b20160515-v',
-                'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20160515-v',
-            },
-            {
-                'timestamp': '2016-06-08',
-                'category': 'technical',
-                'description': 'First Freifunk Vogtland VPN server vpn01',
-                'url': 'https://github.com/FreifunkVogtland/site-ffv/commit/167dc5588025cdfc881cac46edbeddc1dddcb278',
-            },
-            {
-                'timestamp': '2016-10-04',
-                'category': 'technical',
-                'description': 'FFRL based uplink, split from the Freifunk Chemnitz VPN server infrastructure',
-                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/H6S6E6PRMKY6JTL35PZ6XFS6X4NXQQZ6/',
-            },
-            {
-                'timestamp': '2016-10-25',
-                'category': 'organization',
-                'description': 'Founding of Freifunk Vogtland e.V.',
-                'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/message/ZCFDPWATQFZQLMBW6HEXLT26KCPFQM2T/',
-            },
-            {
-                'timestamp': '2018-07-08',
-                'category': 'technical',
-                'description': 'Firmware b20180708-exp splits Freifunk Vogtland in municipality based domains',
-                'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20180708-exp',
-            },
-            {
-                'timestamp': '2019-12-31',
-                'category': 'organization',
-                'description': 'Closing of Freifunk Vogtland e.V.',
-                'url': 'https://vogtland.freifunk.net/wer-ist-freifunk-vogtland/',
-            },
         ],
     },
     "SBG": {
@@ -664,7 +616,12 @@ def generate_city_data(nodelist, prefix):
     apidata = copy.deepcopy(generic_api)
 
     for replacekey in cities[prefix]:
+        if replacekey == 'timeline':
+            continue
         apidata[replacekey] = cities[prefix][replacekey]
+
+    apidata['timeline'] += cities[prefix].get('timeline', [])
+    apidata['timeline'].sort(key=lambda event: event['timestamp'])
 
     apidata['state']['lastchange'] = nodelist['updated_at']
     apidata['state']['nodes'] = len(nodelist['nodes'])
