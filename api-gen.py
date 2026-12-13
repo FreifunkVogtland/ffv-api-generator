@@ -90,6 +90,12 @@ generic_api = {
             'description': 'Meeting with Freifunk Chemnitz, start to use their VPN server infrastructure',
             'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/LEXIDQ66ZOXN2TSVQ3CKXYNZZA7ZLF5K/',
         },
+        {
+            'timestamp': '2016-05-15',
+            'category': 'technical',
+            'description': 'First Gluon based firmware b20160515-v',
+            'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20160515-v',
+        },
     ],
     'url': 'https://vogtland.freifunk.net/',
 }
@@ -447,6 +453,12 @@ cities = {
                 'category': 'technical',
                 'description': 'Meeting with Freifunk Chemnitz, start to use their VPN server infrastructure',
                 'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/LEXIDQ66ZOXN2TSVQ3CKXYNZZA7ZLF5K/',
+            },
+            {
+                'timestamp': '2016-05-15',
+                'category': 'technical',
+                'description': 'First Gluon based firmware b20160515-v',
+                'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20160515-v',
             },
         ],
     },
