@@ -96,6 +96,12 @@ generic_api = {
             'description': 'First Gluon based firmware b20160515-v',
             'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20160515-v',
         },
+        {
+            'timestamp': '2016-06-08',
+            'category': 'technical',
+            'description': 'First Freifunk Vogtland VPN server vpn01',
+            'url': 'https://github.com/FreifunkVogtland/site-ffv/commit/167dc5588025cdfc881cac46edbeddc1dddcb278',
+        },
     ],
     'url': 'https://vogtland.freifunk.net/',
 }
@@ -459,6 +465,12 @@ cities = {
                 'category': 'technical',
                 'description': 'First Gluon based firmware b20160515-v',
                 'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20160515-v',
+            },
+            {
+                'timestamp': '2016-06-08',
+                'category': 'technical',
+                'description': 'First Freifunk Vogtland VPN server vpn01',
+                'url': 'https://github.com/FreifunkVogtland/site-ffv/commit/167dc5588025cdfc881cac46edbeddc1dddcb278',
             },
         ],
     },
