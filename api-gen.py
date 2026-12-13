@@ -10,7 +10,7 @@ import os.path
 import sys
 
 generic_api = {
-    'api': '0.5.1',
+    'api': '0.5.4',
     'name': 'Freifunk Vogtland',
 
     'contact': {
@@ -85,6 +85,7 @@ cities = {
         'location': {
             'city': 'Adorf',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.316667,
                 'lon': 12.266667,
@@ -95,6 +96,7 @@ cities = {
         'location': {
             'city': 'Auerbach',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.509444,
                 'lon': 12.4,
@@ -105,6 +107,7 @@ cities = {
         'location': {
             'city': 'Bad Brambach',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.216667,
                 'lon': 12.316667,
@@ -115,6 +118,7 @@ cities = {
         'location': {
             'city': 'Bad Elster',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.281944,
                 'lon': 12.234722,
@@ -125,6 +129,7 @@ cities = {
         'location': {
             'city': 'Bergen',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.476389,
                 'lon': 12.279167,
@@ -135,6 +140,7 @@ cities = {
         'location': {
             'city': 'Bösenbrunn',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.397222,
                 'lon': 12.1,
@@ -145,6 +151,7 @@ cities = {
         'location': {
             'city': 'Eichigt',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.35,
                 'lon': 12.166667,
@@ -155,6 +162,7 @@ cities = {
         'location': {
             'city': 'Ellefeld',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.483333,
                 'lon': 12.4,
@@ -165,6 +173,7 @@ cities = {
         'location': {
             'city': 'Elsterberg',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.6,
                 'lon': 12.166667,
@@ -175,6 +184,7 @@ cities = {
         'location': {
             'city': 'Falkenstein',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.466667,
                 'lon': 12.366667,
@@ -185,6 +195,7 @@ cities = {
         'location': {
             'city': 'Grünbach',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.452778,
                 'lon': 12.362778,
@@ -195,6 +206,7 @@ cities = {
         'location': {
             'city': 'Heinsdorfergrund',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.622222,
                 'lon': 12.372222,
@@ -205,6 +217,7 @@ cities = {
         'location': {
             'city': 'Klingenthal',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.357126,
                 'lon': 12.468452,
@@ -215,6 +228,7 @@ cities = {
         'location': {
             'city': 'Lengenfeld',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.569454,
                 'lon': 12.364973,
@@ -225,6 +239,7 @@ cities = {
         'location': {
             'city': 'Limbach',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.583889,
                 'lon': 12.252778,
@@ -235,6 +250,7 @@ cities = {
         'location': {
             'city': 'Markneukirchen',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.316667,
                 'lon': 12.316667,
@@ -245,6 +261,7 @@ cities = {
         'location': {
             'city': 'Mühlental',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.451944,
                 'lon': 12.481389,
@@ -255,6 +272,7 @@ cities = {
         'location': {
             'city': 'Muldenhammer',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.435556,
                 'lon': 12.462778,
@@ -265,6 +283,7 @@ cities = {
         'location': {
             'city': 'Netzschkau',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.616667,
                 'lon': 12.25,
@@ -275,6 +294,7 @@ cities = {
         'location': {
             'city': 'Neuensalz',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.518056,
                 'lon': 12.220556,
@@ -285,6 +305,7 @@ cities = {
         'location': {
             'city': 'Neumark',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.666667,
                 'lon': 12.35,
@@ -295,6 +316,7 @@ cities = {
         'location': {
             'city': 'Neustadt',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.466667,
                 'lon': 12.333333,
@@ -305,6 +327,7 @@ cities = {
         'location': {
             'city': 'Oelsnitz',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.416667,
                 'lon': 12.166667,
@@ -315,6 +338,7 @@ cities = {
         'location': {
             'city': 'Pausa-Mühltroff',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.58225,
                 'lon': 11.992194,
@@ -325,6 +349,7 @@ cities = {
         'location': {
             'city': 'Plauen',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.483333,
                 'lon': 12.116667,
@@ -335,6 +360,7 @@ cities = {
         'location': {
             'city': 'Pöhl',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.566667,
                 'lon': 12.15,
@@ -345,6 +371,7 @@ cities = {
         'location': {
             'city': 'Reichenbach',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.620802,
                 'lon': 12.303262,
@@ -355,6 +382,7 @@ cities = {
         'location': {
             'city': 'Rodewisch',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.516667,
                 'lon': 12.416667,
@@ -365,6 +393,7 @@ cities = {
         'location': {
             'city': 'Rosenbach',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.54,
                 'lon': 12.040556,
@@ -375,6 +404,7 @@ cities = {
         'location': {
             'city': 'Schöneck',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.366667,
                 'lon': 12.316667,
@@ -390,6 +420,7 @@ cities = {
         'location': {
             'city': 'Steinberg',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.538889,
                 'lon': 12.477778,
@@ -400,6 +431,7 @@ cities = {
         'location': {
             'city': 'Theuma',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.47,
                 'lon': 12.2225,
@@ -410,6 +442,7 @@ cities = {
         'location': {
             'city': 'Tirpersdorf',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.434722,
                 'lon': 12.254167,
@@ -420,6 +453,7 @@ cities = {
         'location': {
             'city': 'Treuen',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.5425,
                 'lon': 12.302222,
@@ -430,6 +464,7 @@ cities = {
         'location': {
             'city': 'Triebel',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.35,
                 'lon': 12.133333,
@@ -440,6 +475,7 @@ cities = {
         'location': {
             'city': 'Weischlitz',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.447222,
                 'lon': 12.059722,
@@ -450,6 +486,7 @@ cities = {
         'location': {
             'city': 'Werda',
             'country': 'DE',
+            'state': 'DE-SN',
             'geoCode': {
                 'lat': 50.4375,
                 'lon': 12.305556,
