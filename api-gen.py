@@ -415,6 +415,14 @@ cities = {
                'zipcode': '08261'
            },
         },
+        'timeline': [
+            {
+                'timestamp': '2013-01-01',
+                'category': 'lifecycle',
+                'description': 'Founding of Freifunk Vogtland',
+                'url': 'https://vogtland.freifunk.net/wer-ist-freifunk-vogtland/',
+            },
+        ],
     },
     "SBG": {
         'location': {
