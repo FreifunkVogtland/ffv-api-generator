@@ -120,6 +120,12 @@ generic_api = {
             'description': 'Firmware b20180708-exp splits Freifunk Vogtland in municipality based domains',
             'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20180708-exp',
         },
+        {
+            'timestamp': '2019-12-31',
+            'category': 'organization',
+            'description': 'Closing of Freifunk Vogtland e.V.',
+            'url': 'https://vogtland.freifunk.net/wer-ist-freifunk-vogtland/',
+        },
     ],
     'url': 'https://vogtland.freifunk.net/',
 }
@@ -507,6 +513,12 @@ cities = {
                 'category': 'technical',
                 'description': 'Firmware b20180708-exp splits Freifunk Vogtland in municipality based domains',
                 'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20180708-exp',
+            },
+            {
+                'timestamp': '2019-12-31',
+                'category': 'organization',
+                'description': 'Closing of Freifunk Vogtland e.V.',
+                'url': 'https://vogtland.freifunk.net/wer-ist-freifunk-vogtland/',
             },
         ],
     },
