@@ -108,6 +108,12 @@ generic_api = {
             'description': 'FFRL based uplink, split from the Freifunk Chemnitz VPN server infrastructure',
             'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/H6S6E6PRMKY6JTL35PZ6XFS6X4NXQQZ6/',
         },
+        {
+            'timestamp': '2018-07-08',
+            'category': 'technical',
+            'description': 'Firmware b20180708-exp splits Freifunk Vogtland in municipality based domains',
+            'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20180708-exp',
+        },
     ],
     'url': 'https://vogtland.freifunk.net/',
 }
@@ -483,6 +489,12 @@ cities = {
                 'category': 'technical',
                 'description': 'FFRL based uplink, split from the Freifunk Chemnitz VPN server infrastructure',
                 'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/H6S6E6PRMKY6JTL35PZ6XFS6X4NXQQZ6/',
+            },
+            {
+                'timestamp': '2018-07-08',
+                'category': 'technical',
+                'description': 'Firmware b20180708-exp splits Freifunk Vogtland in municipality based domains',
+                'url': 'https://github.com/FreifunkVogtland/site-ffv/tree/b20180708-exp',
             },
         ],
     },
