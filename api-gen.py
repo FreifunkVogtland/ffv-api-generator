@@ -79,26 +79,8 @@ generic_api = {
     },
     'timeline': [
         {
-            'timestamp': '2013-02-16',
-            'category': 'organization',
-            'description': 'Gründung des Freifunk Vogtland',
-            'url': '',
-        },
-        {
-            'timestamp': '2013-02-26',
-            'category': 'technical',
-            'description': 'Skihang in Schöneck wird mit Freifunk versorgt',
-            'url': '',
-        },
-        {
-            'timestamp': '2013-03-27',
-            'category': 'lifecycle',
-            'description': 'Anbindung an die Freifunk Community',
-            'url': 'https://wiki.freifunk.net/',
-        },
-        {
             'timestamp': '2015-04-12',
-            'category': 'lifecycle',
+            'category': 'outreach',
             'description': 'Die Werbung fruchtet: Erster Anfrage von außerhalb der Community, Freifunk in der Neuen Kaffeerösterei in Plauen',
             'url': '',
         },
@@ -511,11 +493,23 @@ cities = {
         },
         'timeline': [
             {
-                'timestamp': '2013-01-01',
+                'timestamp': '2013-02-16',
                 'category': 'lifecycle',
-                'description': 'Gründung des Freifunk Vogtland als lose organisierte Gruppe',
-                'url': 'https://vogtland.freifunk.net/wer-ist-freifunk-vogtland/',
+                'description': 'Gründung des Freifunk Vogtland',
+                'url': '',
             },
+            {
+                'timestamp': '2013-02-26',
+                'category': 'milestone',
+                'description': 'Skihang in Schöneck wird mit Freifunk versorgt',
+                'url': '',
+            },
+            {
+                'timestamp': '2013-03-27',
+                'category': 'organization',
+                'description': 'Anbindung an die Freifunk Community',
+                'url': 'https://wiki.freifunk.net/Freifunk_Vogtland',
+            }
         ],
     },
     "SBG": {
