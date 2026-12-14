@@ -79,9 +79,39 @@ generic_api = {
     },
     'timeline': [
         {
+            'timestamp': '2013-02-16',
+            'category': 'organization',
+            'description': 'Gründung des Freifunk Vogtland',
+            'url': '',
+        },
+        {
+            'timestamp': '2013-02-26',
+            'category': 'technical',
+            'description': 'Skihang in Schöneck wird mit Freifunk versorgt',
+            'url': '',
+        },
+        {
+            'timestamp': '2013-03-27',
+            'category': 'lifecycle',
+            'description': 'Anbindung an die Freifunk Community',
+            'url': 'https://wiki.freifunk.net/',
+        },
+        {
+            'timestamp': '2015-04-12',
+            'category': 'lifecycle',
+            'description': 'Die Werbung fruchtet: Erster Anfrage von außerhalb der Community, Freifunk in der Neuen Kaffeerösterei in Plauen',
+            'url': '',
+        },
+        {
             'timestamp': '2016-04-12',
             'category': 'lifecycle',
             'description': 'Neugründung des Freifunk Vogtland',
+            'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/QANI7KKWLHA7NESKCGDW5MAODU7W7HOS/',
+        },
+        {
+            'timestamp': '2016-04-16',
+            'category': 'organizational',
+            'description': 'Neues Logo gefunden, Danke an Andre',
             'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/QANI7KKWLHA7NESKCGDW5MAODU7W7HOS/',
         },
         {
@@ -101,6 +131,12 @@ generic_api = {
             'category': 'technical',
             'description': 'Erster eigener VPN-Server vpn01 des Freifunk Vogtland',
             'url': 'https://github.com/FreifunkVogtland/site-ffv/commit/167dc5588025cdfc881cac46edbeddc1dddcb278',
+        },
+        {
+            'timestamp': '2016-06-08',
+            'category': 'organizational',
+            'description': 'Projektstart "Freifunk Marktplatz" mit den Stadtwerken Ölsnitz',
+            'url': 'https://vogtland.freifunk.net/mailman3/hyperkitty/list/info@freifunk-vogtland.net/thread/GUVNWJ4PEAO5XDUZDAARQKG4EDZZ32VJ/#2VUYJGIGW64ZF7GP7ALAW7S2NLHW6XOL',
         },
         {
             'timestamp': '2016-10-04',
